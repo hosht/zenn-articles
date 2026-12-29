@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/hosht/zenn-articles#readme",
   "devDependencies": {
-    "textlint": "16.1.4",
+    "textlint": "16.2.0",
     "textlint-rule-preset-ja-technical-writing": "12.1.0",
     "zenn-cli": "0.5.20"
   },
